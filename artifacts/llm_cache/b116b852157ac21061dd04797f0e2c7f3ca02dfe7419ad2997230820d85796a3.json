@@ -1,0 +1,1 @@
+{"id": "chatcmpl-72", "object": "chat.completion", "created": 1795360623, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "ГидроТех поставляет деталь P-3062C."}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 705, "completion_tokens": 20, "total_tokens": 725}}
