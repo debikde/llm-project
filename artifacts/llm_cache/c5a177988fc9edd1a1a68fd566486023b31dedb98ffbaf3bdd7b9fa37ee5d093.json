@@ -1,0 +1,1 @@
+{"id": "chatcmpl-240", "object": "chat.completion", "created": 1795359113, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "{\"answer\": \"В линейку Бриз\", \"score\": 10}"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 422, "completion_tokens": 21, "total_tokens": 443}}
